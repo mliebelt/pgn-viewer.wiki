@@ -1,4 +1,4 @@
 This page will summarize pages for tickets, so it will be the reference part of it. I add here all the time left the original issue, on the right then an additional wiki page. So only issues where a wiki page exists is added there.
 
 * Ticket [25](https://github.com/mliebelt/PgnViewerJS/issues/25): Page [Allow creating divs by the user](https://github.com/mliebelt/PgnViewerJS/wiki/Ticket-25:-Allow-adding-divs-by-user)
-* Ticket #78: [Use chessground as chess board](/wiki/Ticket-78: Chessground)
+* Ticket #78: [Use chessground as chess board](/wiki/Ticket-78:-Chessground)
