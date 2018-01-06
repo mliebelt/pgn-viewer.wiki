@@ -7,3 +7,11 @@ Here is a first list of things to do:
   * Pieces and board are set by using classes in the surrounding divs (it is ok to use the div itself).
 * There are many features included automatically, that can be used: marking with circles and arrows, ...
 * The whole drag and drop functionality is already done, and there are some examples available, how to support chess rules by using `chess.js` and configuration parameter `movable`.
+* Chessground has no dependency at all, so there is a chance to get rid of jQuery all together.
+
+# jQuery
+
+This came from `chessboard.js`, and I have used some functionality in it.
+* `pgn.js`
+  * `$.ajax`: to read PGN data from file / URL. (see https://www.w3schools.com/xml/ajax_intro.asp as introduction, and easy to use example)
+  * `$.each`: to iterate over an array. (Found an implementation in i18n, that could be used here as well as replacement)
