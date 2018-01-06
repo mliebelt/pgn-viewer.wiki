@@ -1,5 +1,13 @@
 This page collects information about Chessground and the changes that are necessary to  use in the future Chessground instead of chessboard.js.
 
+# Advantages
+
+* Minified version is only 30 KB
+* No dependency to any other library (but will use `chess.js` for logic).
+* Excellent support by the community, very active.
+
+# TODOs
+
 Here is a first list of things to do:
 
 * Configuration of Chessground is similar to chessboard.js, with some subtle differences
@@ -9,7 +17,11 @@ Here is a first list of things to do:
 * The whole drag and drop functionality is already done, and there are some examples available, how to support chess rules by using `chess.js` and configuration parameter `movable`.
 * Chessground has no dependency at all, so there is a chance to get rid of jQuery all together.
 
-# jQuery
+## Configuration
+
+The files `api.ts`, `config.ts` and `state.ts` show how to use the board. Additional with the examples, it should be easy to find for each current functionality a replacement. Edit mode will be a little bit more difficult, but doable.
+
+## jQuery
 
 This came from `chessboard.js`, and I have used some functionality in it.
 * `pgn.js`
