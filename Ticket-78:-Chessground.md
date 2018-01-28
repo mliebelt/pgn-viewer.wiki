@@ -21,6 +21,32 @@ Here is a first list of things to do:
 
 The files `api.ts`, `config.ts` and `state.ts` show how to use the board. Additional with the examples, it should be easy to find for each current functionality a replacement. Edit mode will be a little bit more difficult, but doable.
 
+Current mapping is:
+
+* showNotation ==> coordinates (boolean)
+* pieceStyle ==> set as class  of the div
+* theme ==> set as class of the div
+* width ==> width (e.g. '400px', default ~ '320px')
+* orientation ==> orientation (default 'white', or 'black')
+* position ==> fen (default 'start')
+* boardSize ?? Should set the size of the board, but does not work as expected.
+
+### Configuration sizes: goal
+
+We have some different sizes at the end:
+
+* The whole div, formerly set by setting the div in the HTML code. Now parameter `width`.
+* The board width and  height, set by `boardSize`.
+* The moves width, set by `movesWidth`.
+* The moves height, set by `movesHeight`. Only relevant, if as layout we have left or right, so the moves height defines if to scroll. If not set, takes the space needed.
+
+Those may depend on the mode to use:
+
+* board: `boardSize`, synonym to `width`
+* view: all combinations possible
+* edit: see view
+* print: boards are inlined, so the board should not be wider than the moves.
+
 ## jQuery
 
 This came from `chessboard.js`, and I have used some functionality in it.
