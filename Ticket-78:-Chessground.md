@@ -54,12 +54,12 @@ This came from `chessboard.js`, and I have used some functionality in it.
   * `$.ajax`: to read PGN data from file / URL. (see https://www.w3schools.com/xml/ajax_intro.asp as introduction, and easy to use example)
   * `$.each`: to iterate over an array. (Found an implementation in i18n, that could be used here as well as replacement)
 * `pgnv.js`
-  * `$.each` as above
-  * `$.isEmptyObject`: Could be replaced easily
-  * `$.i18n`: Should come from the same library, and should be usable without that.
-  * `$('script[src*=pgnvjs]')`: Complex query to find the location of the library.
-  * lookup of objects with ID: replace by `document.getElementById`
-  * A lot in the `pgnEdit` part: comments, NAGs, adding / removing classes, ... All could be done, but is work to do.
-* `jquery.multiselect.js` Used for the NAGs, could be replaced.
-* `jquery.timer.js` For the playing animation. Could be adapted to have no dependency to jQuery at all.
+  * `$.each` as above ==> replaced by underscore (should be eliminated all together)
+  * `$.isEmptyObject`: Could be replaced easily ==> replacement from underscore
+  * `$.i18n`: Should come from the same library, and should be usable without that. ==> works without jQuery, inclusion of locale files is strange (and performance is not goog)
+  * `$('script[src*=pgnvjs]')`: Complex query to find the location of the library. ==> no replacement yet, removed it, but leads to strange results elsewhere.
+  * lookup of objects with ID: replace by `document.getElementById` or `document.querySelector`
+  * A lot in the `pgnEdit` part: comments, NAGs, adding / removing classes, ... All could be done, but is work to do. ==> this is the biggest obstacle at the moment.
+* `jquery.multiselect.js` Used for the NAGs, could be replaced. ==> How about a popup, that contains all options in a 2-dim space (like lichess.org in its study)? Works there well, and we could include some logic as well. So we don't should use a different library
+* `jquery.timer.js` For the playing animation. Could be adapted to have no dependency to jQuery at all. ==> Found a replacement
 * `jquery.visible.js`, `jquery.hotkeys.js` Not used any more.
