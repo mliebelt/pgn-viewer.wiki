@@ -13,3 +13,14 @@ The change to the UI would be the following:
 
 * Add to the view buttons a "?" button to get help.
 * Add a text line below / above the buttons to allow feedback to the player.
+
+Change in algorithm:
+
+* Don't allow `nextMove` / `lastMove` below the point the player has already guessed the moves.
+* React on each played move by
+  * displaying that the move was wrong (something like "not the best move, try another one") and taking the move back.
+  * giving applause to the move
+* React on the last move to play, that the solution was found (something like "you found the solution for the puzzle").
+* The feedback given has to be internationalized, and may be an additional parameter of the configuration.
+* The PGN given are only the valid moves, no variations allowed.
+* There has to be set an initial position, from where to start the puzzle.
