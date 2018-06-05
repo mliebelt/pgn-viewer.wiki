@@ -11,3 +11,5 @@
 Following is a collection of annotations that may  bring problems with it. They were mostly taken from studies from lichess.org, and referenced including the URL.
 
 They will give me some material that allows to check if the grammar is "good enough" for understanding everything possible.
+
+https://lichess.org/study/lpYmlTD5/IEy0hIna
