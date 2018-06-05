@@ -5,3 +5,9 @@
 # Notation from Chessbase
 
 `1. e4 {[%csl Rd4,Yd5,Ge4,Rf4,Yf5][%cal Ge4e6,Ye4d5,Ye4f5,Re4f4,Re4d4]} f5 *`
+
+# Collection of Annotations
+
+Following is a collection of annotations that may  bring problems with it. They were mostly taken from studies from lichess.org, and referenced including the URL.
+
+They will give me some material that allows to check if the grammar is "good enough" for understanding everything possible.
