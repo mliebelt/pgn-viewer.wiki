@@ -13,3 +13,6 @@ Following is a collection of annotations that may  bring problems with it. They 
 They will give me some material that allows to check if the grammar is "good enough" for understanding everything possible.
 
 https://lichess.org/study/lpYmlTD5/IEy0hIna
+Does not work at the moment, has to do with double comments in it and the variations.
+
+`1. e4 e5 {[%csl Ra1]} ( 1... c5 {[%csl Ra1]} 2. Nf3 d6 {[%csl Ra1]} ) ( 1... d6 {[%csl Ra1]}  2. d4 Nf6 )` works well, have tested in the grammar.
