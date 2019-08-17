@@ -29,4 +29,20 @@ There is the special comment for comment annotations, which are arrows and circl
 The future implementation should allow comments anywhere. This will lead to the following change:
 
 * Parse all things, and collect them in one order.
-* Some of them are necessary like SAN for the move, and some are optional, like comments and NAGs
+* Some of them are necessary like SAN for the move, and some are optional, like comments and NAGs.
+
+So the representation should include:
+
+* Necessary: fig, col, row, notation (== san), variations (an array of moves)
+* Optional: disc, strike, check, moveNumber, promotion
+* In any order: NAGs, comments
+
+To represent the exactly same, every part of the notation has to be typed, so that every instance is then able to represent itself in the output.
+
+So the following type system would help here:
+
+* MoveNumber: int, may depend on the color
+* SAN: Fig Col Row (like Nf3)
+* Nag: for every nag, includes the number, with some mapping.
+* Comment: Any comment
+* CommentAnnotation: with the special role to create symbols (arrows, circles, ...) on the board.
