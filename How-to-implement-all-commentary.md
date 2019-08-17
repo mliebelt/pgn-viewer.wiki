@@ -1,4 +1,4 @@
-See the ticket #97 for the original request.
+See the ticket [#97](https://github.com/mliebelt/PgnViewerJS/issues/97) for the original request.
 
 # Context
 
