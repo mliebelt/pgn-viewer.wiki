@@ -13,3 +13,20 @@ See the ticket [#97](https://github.com/mliebelt/PgnViewerJS/issues/97) for the 
 * `1. d4 {c1} ! {c2} $17`: This is unclear, if it is allowed to have a comment in between.
 
 I found that from the 6 symbols !,!!,?,??,?!,!? only one is allowed per move. See [spec chapter 8](http://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm#c8.2.3) for details.
+
+# Current implementation
+
+The current implementation allows exactly 3 comment sections, which is not sufficient according to the spec. Those are:
+
+* moveComment: Starts before the move number.
+* commentBefore: Starts before the move, but after the move number.
+* commentAfter: Starts after the move.
+
+There is the special comment for comment annotations, which are arrows and circles (in the used Chessground named board from lichess). This has to be one comment, and is normally not written by humans, but by machines.
+
+# Future implementation
+
+The future implementation should allow comments anywhere. This will lead to the following change:
+
+* Parse all things, and collect them in one order.
+* Some of them are necessary like SAN for the move, and some are optional, like comments and NAGs
