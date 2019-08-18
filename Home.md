@@ -6,4 +6,4 @@ I will try to use that wiki, perhaps it is possible to add there things that are
 
 ----
 
-Not changed too much the last 15 months here, so not sure if I will continue to add anything significant here. I have worked more with tickets, and that was sufficient for me. And projects helped a lot.
+I should have an idea what to do with the wiki (kind of) here. Just trying ...
