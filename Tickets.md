@@ -5,5 +5,5 @@ This page will summarize pages for tickets, so it will be the reference part of 
 * Ticket [2](https://github.com/mliebelt/PgnViewerJS/issues/2) and [92](https://github.com/mliebelt/PgnViewerJS/issues/92): Page [Guess the move]
 + Ticket [91](https://github.com/mliebelt/PgnViewerJS/issues/91): Page [Move circle and arrow notation](https://github.com/mliebelt/PgnViewerJS/wiki/Move-circle-and-arrow-notation)
 * Ticket #97: Page [How to implement all commentary](https://github.com/mliebelt/PgnViewerJS/wiki/How-to-implement-all-commentary)
-* Ticket [121](https://github.com/mliebelt/PgnViewerJS/issues/121): Page [Support Chess960]
+* Ticket [121](https://github.com/mliebelt/PgnViewerJS/issues/121): Page [Support Chess960](https://github.com/mliebelt/PgnViewerJS/wiki/Support-Chess960)
 
