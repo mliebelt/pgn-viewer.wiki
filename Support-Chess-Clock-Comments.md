@@ -38,6 +38,9 @@ clockCommand
   / "egt" { return "egt"; }
   / "emt" { return "emt"; }
   / "mct" { return "mct"; }
+clockValue
+  = h1:digit? h2:digit ":" m1:digit m2:digit ":" s1:digit s2:digit 
+  { var ret = ""; if (h1) { ret += h1 }; ret += h2 + m1 + m2 + s1 + s2; return ret; }
 ```
 
 Comments on that
