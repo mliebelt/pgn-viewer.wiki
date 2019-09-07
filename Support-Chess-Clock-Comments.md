@@ -33,6 +33,11 @@ commentAnnotations
   / commentAnnotationClock
 commentAnnotationClock
   = bl whiteSpace? "%" cc:clockCommand whiteSpace cv:clockValue whiteSpace? br { var ret = {}; ret.cc = cv; return ret; }
+clockCommand
+  = "clk" { return "clk"; }
+  / "egt" { return "egt"; }
+  / "emt" { return "emt"; }
+  / "mct" { return "mct"; }
 ```
 
 Comments on that
