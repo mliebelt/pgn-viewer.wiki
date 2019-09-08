@@ -32,15 +32,18 @@ commentAnnotations
   = ...
   / commentAnnotationClock
 commentAnnotationClock
-  = bl whiteSpace? "%" cc:clockCommand whiteSpace cv:clockValue whiteSpace? br { var ret = {}; ret.cc = cv; return ret; }
+  = bl whiteSpace? "%" cc:clockCommand whiteSpace cv:clockValue whiteSpace? br 
+  { var ret = {}; ret[cc] = cv; return ret; }
 clockCommand
   = "clk" { return "clk"; }
   / "egt" { return "egt"; }
   / "emt" { return "emt"; }
   / "mct" { return "mct"; }
 clockValue
-  = h1:digit? h2:digit ":" m1:digit m2:digit ":" s1:digit s2:digit 
-  { var ret = ""; if (h1) { ret += h1 }; ret += h2 + m1 + m2 + s1 + s2; return ret; }
+  = h1:digit h2:digit? ":" m1:digit m2:digit ":" s1:digit s2:digit 
+  { var ret = h1; if (h2) { ret += h2 }; ret += ":" + m1 + m2 + ":" + s1 + s2; return ret; }
+digit
+  = d:[0-9] { return d; }
 ```
 
 Comments on that
