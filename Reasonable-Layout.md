@@ -22,4 +22,4 @@ Here are some examples, that may be relevant (or not, just collecting).
 * Chessground has a default board size of 320px (if not set).
 * Grid is possible to have a reasonable layout, but if elements are variable sized, it gets complex
   * Moves height depends on the number of moves (and comments). If you reserve in top-layout 40% of the whole space for moves, that is too much. So perhaps there should be some heuristic:
-    * # half moves == # vmin (but not more than 40%??)
+    * number of half moves == # vmin (but not more than 40%??)
