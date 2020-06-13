@@ -1,4 +1,4 @@
-What are the problems that most of the people want to solve? See #158
+What are the problems that most of the people want to solve? See ticket [#158](https://github.com/mliebelt/PgnViewerJS/issues/158)
 
 * Have a consistent layout most of the time (without too much hassle).
 * Have some useful defaults, if needed, but ensure that settings of the user will win.
