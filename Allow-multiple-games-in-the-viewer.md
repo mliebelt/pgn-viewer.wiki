@@ -8,8 +8,8 @@ Here some thought about what is the goal, what the options are, and what the usa
 
 ## Options
 
-* visualize the list of games by a dropdown
-* visualize the list of games by an additional list 
+* visualize the list of games by a dropdown ==> done
+* (visualize the list of games by an additional list) not really necessary, only if the reader would be like a database (which is not). So no search, no filtering, ... and therefore no need to have additional place wasted for the list.
 
 ## Usage
 
