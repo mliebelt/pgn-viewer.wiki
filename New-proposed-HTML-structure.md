@@ -38,3 +38,17 @@ This page tries to translate the current structure to something that is much mor
   </div>
 </div>
 ```
+
+New (shortened, but  with many more elements)
+
+```
+<moves>
+  <move>
+    <move-nr>1</move-nr>
+    <san>e4</san>
+    <nags><nag>!</nag></nags>
+    <comment after>  alternative could be </comment>
+  </move>
+...
+</moves>
+```
