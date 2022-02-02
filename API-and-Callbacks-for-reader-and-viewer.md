@@ -19,11 +19,11 @@ By using the base API, it is not at all obvious how to use it programmatically b
 * Define events that are reasonable to be interested in.
 * Define for those callback possibilities, that can be used by the user.
 
-### Reader API
+## Reader API
 
 In the following section, the current implemented API is marked with (c), the future API is marked with (f).
 
-### Viewer API
+## Viewer API
 
 I would like to have different APIs depending on the `mode` the viewer is in. In the long run, it would be nice to have a wrapper object, which is automatically built by calling the (currently) 4 base modes: `pgnBoard`, `pgnPrint`, `pgnView` and `pgnEdit`.
 
@@ -32,10 +32,22 @@ The following is a trial, how to structure it, so that it can be written and cha
 | API                              | Description                                   | Modes |
 |----------------------------------|-----------------------------------------------|-------|
 | `changeConfig(<Map<Key,Value>>)` | Allows to change the currently existing configuration. This will then be merged with the current configuration. New values overwrite existing ones  then. For the viewer, the current position will be restored (`setPosition`), for the editor, the current PGN will replace the one given in the original configuration. | all |
+| `getConfig()                     | Returns the current configuration of the viewer. | all |
 | `getPosition()`                  | Returns the current position as FEN string.   | board, view, edit |
 | `setPosition(<FEN\|number>)`             | Sets the current position of the board. Depending on the mode, this may have a different effect: board --> just show that position; view, edit --> see if one of the moves leads to that position, and go to that. If the argument is a number, it is the move number of the main line, starting with 0. | board, view, edit |
 | `move(<Move>)`                   | From the current position, try to do that move. | view, edit |
+| `getReader()`                    | Returns the pgn-reader that is used by the viewer. May be necessary to have more control over chess capabilities. | board, view, edit |
+| `getChess()`                     | Chess object, to have some chess capabilities not given by the reader. |
 
-#### Remarks
+### Remarks
 
 * `setPosition` is similar to `makeMove`, which is really complicated, and will not work with the number of different arguments you can try. This would be the chance to change that API to something much simpler.
+
+## Notifications
+
+For notifications, I will try to do a similar approach. Collect possible events and callbacks, and describe for each how they could be used. They should as well depend on the mode that is used.
+
+| Event             | Description                          | Modes |
+|-------------------|--------------------------------------|-------|
+| `afterMove`       | Inform the listener about a move done. The move itself will be part of the event. | view, edit |
+| `afterChangeConfig` | Inform about a change in the configuration. Give the changes as argument. | board, view, edit | 
