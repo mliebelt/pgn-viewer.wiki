@@ -19,4 +19,23 @@ By using the base API, it is not at all obvious how to use it programmatically b
 * Define events that are reasonable to be interested in.
 * Define for those callback possibilities, that can be used by the user.
 
-**TO BE CONTINUED**
+### Reader API
+
+In the following section, the current implemented API is marked with (c), the future API is marked with (f).
+
+### Viewer API
+
+I would like to have different APIs depending on the `mode` the viewer is in. In the long run, it would be nice to have a wrapper object, which is automatically built by calling the (currently) 4 base modes: `pgnBoard`, `pgnPrint`, `pgnView` and `pgnEdit`.
+
+The following is a trial, how to structure it, so that it can be written and changed, and is readable.
+
+| API                              | Description                                   | Modes |
+|----------------------------------|-----------------------------------------------|-------|
+| `changeConfig(<Map<Key,Value>>)` | Allows to change the currently existing configuration. This will then be merged with the current configuration. New values overwrite existing ones  then. For the viewer, the current position will be restored (`setPosition`), for the editor, the current PGN will replace the one given in the original configuration. | all |
+| `getPosition()`                  | Returns the current position as FEN string.   | board, view, edit |
+| `setPosition(<FEN\|number>)`             | Sets the current position of the board. Depending on the mode, this may have a different effect: board --> just show that position; view, edit --> see if one of the moves leads to that position, and go to that. If the argument is a number, it is the move number of the main line, starting with 0. | board, view, edit |
+| `move(<Move>)`                   | From the current position, try to do that move. | view, edit |
+
+#### Remarks
+
+* `setPosition` is similar to `makeMove`, which is really complicated, and will not work with the number of different arguments you can try. This would be the chance to change that API to something much simpler.
