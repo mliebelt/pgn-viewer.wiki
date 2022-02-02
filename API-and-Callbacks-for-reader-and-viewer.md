@@ -32,7 +32,7 @@ The following is a trial, how to structure it, so that it can be written and cha
 | API                              | Description                                   | Modes |
 |----------------------------------|-----------------------------------------------|-------|
 | `changeConfig(<Map<Key,Value>>)` | Allows to change the currently existing configuration. This will then be merged with the current configuration. New values overwrite existing ones  then. For the viewer, the current position will be restored (`setPosition`), for the editor, the current PGN will replace the one given in the original configuration. | all |
-| `getConfig()                     | Returns the current configuration of the viewer. | all |
+| `getConfig()`                    | Returns the current configuration of the viewer. | all |
 | `getPosition()`                  | Returns the current position as FEN string.   | board, view, edit |
 | `setPosition(<FEN\|number>)`             | Sets the current position of the board. Depending on the mode, this may have a different effect: board --> just show that position; view, edit --> see if one of the moves leads to that position, and go to that. If the argument is a number, it is the move number of the main line, starting with 0. | board, view, edit |
 | `move(<Move>)`                   | From the current position, try to do that move. | view, edit |
