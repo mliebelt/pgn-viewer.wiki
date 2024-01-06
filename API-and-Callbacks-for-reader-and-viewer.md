@@ -38,6 +38,8 @@ The following is a trial, how to structure it, so that it can be written and cha
 | `move(<Move>):PgnReaderMove`                   | From the current position, try to do that move. Be flexible in the representation for the move. Returns the generated (or existing) move that was then played on the board. Returns null in case of an error. | view, edit |
 | `getReader():PgnReader`                    | Returns the pgn-reader that is used by the viewer. May be necessary to have more control over chess capabilities. | board, view, edit |
 | `getChess():Chess`                     | Chess object, to have some chess capabilities not given by the reader. |
+| `startTimer()`      | Starts the timer of the viewer. | view, edit |
+| `stopTimer()`       | Stops the timer of the viewer.  | view, edit |
 
 ### Remarks
 
