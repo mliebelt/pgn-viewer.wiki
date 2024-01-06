@@ -27,6 +27,20 @@ In the following section, the current implemented API is marked with (c), the fu
 
 I would like to have different APIs depending on the `mode` the viewer is in. In the long run, it would be nice to have a wrapper object, which is automatically built by calling the (currently) 4 base modes: `pgnBoard`, `pgnPrint`, `pgnView` and `pgnEdit`.
 
+Before doing it concrete in the table, here a new try to isolate the interesting parts:
+
+* read(config): should read a PGN / file, there may be variants for readGame, readGames. Focus here is to read the pgn, check the moves, build the static structure of the moves, and return that structure then.
+  * parse(pgn|file, config): first step, calls the parser, not too much additionally.
+  * check(game, config): validates the game read, converts the game into something that then can be played/edited.
+* view(game, config): returns something, that has then the right API to play the game in the viewer. 
+  * setPosition(fen): search in the moves for the first position that matches the fen.
+  * makeMove(san): search in the moves the position, where that move was done. Make that move then. Error if move cannot be found.
+* edit(game): returns something, that allows to edit then the game based on the given game. Similar to view, but some of the API calls will work different.
+
+The problem I have to solve is, how state is handled here. When a move is made, it is known to the viewer what the current position is. So the state that is known is:
+
+* `PgnGame`: tags, gameComment and moves
+
 The following is a trial, how to structure it, so that it can be written and changed, and is readable.
 
 | API                              | Description                                   | Modes |
