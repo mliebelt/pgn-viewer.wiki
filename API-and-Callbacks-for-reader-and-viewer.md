@@ -21,7 +21,10 @@ By using the base API, it is not at all obvious how to use it programmatically b
 
 ## Reader API
 
-In the following section, the current implemented API is marked with (c), the future API is marked with (f).
+The  reader API is developed in the [new repo pgn-reader](https://github.com/mliebelt/pgn-reader), but the requirements of that API are documented here. From the perspective of the viewer, the reader
+
+* must ensure that the PGN / file is correctly read
+* provides a sufficient API to play through the moves then XOR to allow adding new moves/comments/NAGs/... to the PGN while editing it.
 
 ## Viewer API
 
@@ -29,7 +32,7 @@ I would like to have different APIs depending on the `mode` the viewer is in. In
 
 Before doing it concrete in the table, here a new try to isolate the interesting parts:
 
-* read(config): should read a PGN / file, there may be variants for readGame, readGames. Focus here is to read the pgn, check the moves, build the static structure of the moves, and return that structure then.
+* read(config): should read a PGN / file, there may be variants for readGame, readGames. Focus here is to read the pgn, check the moves, build the static structure of the moves, and return that structure then. **This is the requirement to `pgn-reader`, so not built in the viewer then.**
   * parse(pgn|file, config): first step, calls the parser, not too much additionally.
   * check(game, config): validates the game read, converts the game into something that then can be played/edited.
 * view(game, config): returns something, that has then the right API to play the game in the viewer. 
