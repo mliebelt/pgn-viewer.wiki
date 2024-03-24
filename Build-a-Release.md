@@ -22,3 +22,15 @@ The following page describes exactly from the perspective of a developer what ha
 10. Commit and push on the main branch, and double check if the release is built, and does not fail on the server.
 11. Publish the new release on NPM: `npm publish --access public`.
 12. After publishing, check on npm that the new release is available: https://www.npmjs.com/package/@mliebelt/pgn-viewer
+
+## Updating documentation
+
+*Include information what may be updated, and how to see and do it then.*
+
+## Updating examples
+
+*A first draft, when and why examples are built, and how they can be improved (over time)*
+
+## Publishing to NPM
+
+*What are the necessary things I have to understand, how can things be tested, when critical changes are done, before doing the publication (to not burn some versions), ...*
