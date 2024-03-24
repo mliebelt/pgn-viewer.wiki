@@ -1,4 +1,4 @@
-This page will summarize pages for tickets, so it will be the reference part of it. I add here all the time left the original issue, on the right then an additional wiki page. So only issues where a wiki page exists is added there.
+This page will summarize pages for tickets, so it will be the reference part of it. I add here all the time left the original issue, on the right then an additional wiki page. So only issues where a wiki page exists are added there.
 
 * Ticket [2](https://github.com/mliebelt/PgnViewerJS/issues/2) and [92](https://github.com/mliebelt/PgnViewerJS/issues/92): Page [Guess the move](https://github.com/mliebelt/PgnViewerJS/wiki/Guess-the-move)
 * Ticket [12](https://github.com/mliebelt/PgnViewerJS/issues/12): Page [Allow multiple games in the viewer](https://github.com/mliebelt/PgnViewerJS/wiki/Allow-multiple-games-in-the-viewer) 
