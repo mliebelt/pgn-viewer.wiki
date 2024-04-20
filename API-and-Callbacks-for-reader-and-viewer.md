@@ -25,11 +25,13 @@ The  reader API is developed in the [new repo pgn-reader](https://github.com/mli
 
 * must ensure that the PGN / file is correctly read
 * provides a sufficient API to play through the moves then XOR to allow adding new moves/comments/NAGs/... to the PGN while editing it.
+* Change: the reader should be responsible for only one game at a time, so all APIs to manage the games will be removed
+* split the viewer and editor API
 
 Check the relevant parts of the reader for having the concrete API:
 
 * Extract from the reader the current exported functions ✔️ 
-* Go through each of them on the usage side (viewer) and comment on it (done in file `api-comments.txt`) ✔️ 
+* Go through each of them on the usage side (viewer) and comment on it (done in file `api-comments.md`) ✔️ 
 * Restructure the remaining functions, to get a more clean API.
 
 ## Viewer API
